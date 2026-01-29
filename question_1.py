@@ -32,4 +32,6 @@ class UserService:
 user_service = UserService()
 
 user_service.generate_notification()
+
+print("John Does solution")
        
