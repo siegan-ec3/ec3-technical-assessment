@@ -12,12 +12,13 @@
 ## How to submit
 - Create a new git branch with your name e.g. john-doe
 - Commit and push your solution to this branch    
+- Create a Solutions.md explaining your train of thought 
 
 ## Scenario
 Assume you have a UserService class which has a method `generate_notification` to send an email when a user is created.
 There is a new requirement that states notifications should now have the ability to send SMS's as well.
 How would you go about adding the functionality to send either an Email or SMS from the generate_notification() method?
-
+sfdfsd
 """
 
 class Email:
